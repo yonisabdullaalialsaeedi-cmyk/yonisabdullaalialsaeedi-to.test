@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Remix: فتوى | السيد العلامة شمس الدين شرف الدين",
+  "description": "التطبيق الرسمي لطرح الأسئلة الشرعية واستقبال الفتاوى من فضيلة السيد العلامة شمس الدين شرف الدين، مفتي الديار اليمنية. تطبيق آمن، سريع، وسهل الاستخدام.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
